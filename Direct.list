@@ -8,7 +8,8 @@ DOMAIN-SUFFIX,hao123.com
 DOMAIN-SUFFIX,kiyawei.cn
 DOMAIN-SUFFIX,onedrive.live.com
 DOMAIN-SUFFIX,live.com
-
+DOMAIN-SUFFIX,kiyawei.cn
+DOMAIN-SUFFIX,m-team.cc
 # 域名关键字匹配
 DOMAIN-KEYWORD,baidu
 
